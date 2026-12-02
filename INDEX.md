@@ -1,14 +1,16 @@
 ---
-title: MiFormulas - スマホで書ける数式ノート
+title: Formula Scorta - スマホで書ける数式ノート
 description: スマホで数式をきれいに、楽に書けて、書きためられるノート。iOS・Android 向け。アカウント登録は不要です。
 lang: ja
 pageType: promo
 assetDepth: 0
 ---
 
-# MiFormulas
+# Formula Scorta
 
 **スマホで数式をきれいに、楽に書けて、書きためられるノート**
+
+2026年12月の v1.1.0 で、名前を MiFormulas から Formula Scorta に変えました。メモ、Premium の購入、設定はそのまま引き継がれます。
 
 ---
 
@@ -40,6 +42,14 @@ assetDepth: 0
 - **Premium（買い切り）**: 一度購入すれば、件数の上限なく使えます
 
 サブスクリプションはありません。購入は App Store / Google Play を通じて行われます。
+
+---
+
+## ダウンロード
+
+[![App Store](assets/badges/app-store-badge.svg)](https://apps.apple.com/jp/app/formula-scorta-%E6%95%B0%E5%BC%8F%E3%83%A1%E3%83%A2/id6826507090)
+
+[![Google Play](assets/badges/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.netplan.miformulas)
 
 ---
 

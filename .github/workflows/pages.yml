@@ -1,4 +1,4 @@
-name: Deploy MiFormulas Site (GitHub Pages)
+name: Deploy Formula Scorta Site (GitHub Pages)
 
 on:
   push:
