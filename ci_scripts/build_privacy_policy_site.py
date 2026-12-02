@@ -54,10 +54,10 @@ PROMO_CSS = """
 
 
 def build_html(markdown_text: str, meta: dict[str, str]) -> str:
-    title = meta.get("title", "MiFormulas Privacy Policy")
+    title = meta.get("title", "Formula Scorta Privacy Policy")
     description = meta.get(
         "description",
-        "MiFormulas プライバシーポリシー",
+        "Formula Scorta プライバシーポリシー",
     )
     last_updated = meta.get("lastUpdated", "")
     lang = meta.get("lang", "ja")
@@ -83,7 +83,7 @@ def build_html(markdown_text: str, meta: dict[str, str]) -> str:
     extra_css = PROMO_CSS if page_type == "promo" else ""
     depth = meta.get("assetDepth", "")
     assets_prefix = "../" * int(depth) if depth else ""
-    icon_alt = "MiFormulas" if lang == "en" else "MiFormulas アイコン"
+    icon_alt = "Formula Scorta" if lang == "en" else "Formula Scorta アイコン"
     icon_html = (
         f'<img class="app-icon" src="{assets_prefix}assets/icons/'
         f'app-icon-256.png" alt="{html.escape(icon_alt)}" width="96" '

@@ -1,14 +1,16 @@
 ---
-title: MiFormulas - A Math Notebook for Your Phone
+title: Formula Scorta - A Math Notebook for Your Phone
 description: A notebook for writing math beautifully and easily on your phone, and keeping it. For iOS & Android. No sign-up required.
 lang: en
 pageType: promo
 assetDepth: 1
 ---
 
-# MiFormulas
+# Formula Scorta
 
 **Write math beautifully and easily on your phone, and keep it**
+
+In version 1.1.0 (December 2026), MiFormulas was renamed Formula Scorta. Your notes, Premium purchase and settings carry over.
 
 ---
 
@@ -40,6 +42,14 @@ Free to start.
 - **Premium (one-time purchase)**: Buy once, and keep as many notes as you like
 
 There is no subscription. Purchases are made through the App Store / Google Play.
+
+---
+
+## Download
+
+[![App Store](../assets/badges/app-store-badge.svg)](https://apps.apple.com/us/app/formula-scorta-math-notes/id6826507090)
+
+[![Google Play](../assets/badges/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.netplan.miformulas)
 
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: Privacy Policy - MiFormulas
-description: Privacy Policy for the MiFormulas app. This document describes how data is stored, used, and protected.
-version: 1.1
-lastUpdated: 2026-10-25
+title: Privacy Policy - Formula Scorta
+description: Privacy Policy for the Formula Scorta app. This document describes how data is stored, used, and protected.
+version: 1.2
+lastUpdated: 2026-12-02
 lang: en
 updatedLabel: Last updated
 assetDepth: 2
@@ -10,9 +10,9 @@ assetDepth: 2
 
 # Privacy Policy
 
-Last updated: October 25, 2026
+Last updated: December 2, 2026
 
-**MiFormulas** is a personal note app for writing and keeping math formulas together with text. It has no app account, no developer server, no analytics, and no ads. All notes are stored on your device, and the developer cannot see them.
+**Formula Scorta** (formerly MiFormulas) is a personal note app for writing and keeping math formulas together with text. It has no app account, no developer server, no analytics, and no ads. All notes are stored on your device, and the developer cannot see them.
 
 ---
 
@@ -85,5 +85,6 @@ support (at) netplan.co.jp
 
 | Version | Date | Changes |
 |---------|-----|---------|
+| 1.2 | 2026-12-02 | Renamed the app from MiFormulas to Formula Scorta (no change in how data is handled) |
 | 1.1 | 2026-10-25 | Rewritten more concisely (no change in how data is handled) |
 | 1.0 | 2026-10-25 | Initial release |
